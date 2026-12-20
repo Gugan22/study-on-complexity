@@ -1,0 +1,44 @@
+{
+  "hasDuplicate": {
+    "description": "1.4 Demo: same code, bigger input (1 ns/step estimate & recorded run)",
+    "rows": [
+      { "n": 1000, "versionA_steps": 499500, "versionA_ms": 0.5, "versionB_steps": 1000, "versionB_ms": 0.01 },
+      { "n": 100000, "versionA_steps": 4999950000, "versionA_ms": 5000, "versionB_steps": 100000, "versionB_ms": 1.2 },
+      { "n": 1000000, "versionA_steps": 499999500000, "versionA_ms": 480000, "versionB_steps": 1000000, "versionB_ms": 14.5 }
+    ]
+  },
+  "jmhListVsHashSet": {
+    "description": "2.42 Demo: JMH ContainsBench (ns/op, Mode.AverageTime)",
+    "unit": "ns/op",
+    "rows": [
+      { "size": 1000, "listContains": 620.4, "setContains": 8.2 },
+      { "size": 10000, "listContains": 6410.8, "setContains": 8.5 },
+      { "size": 100000, "listContains": 68920.3, "setContains": 9.1 }
+    ]
+  },
+  "rowVsCol": {
+    "description": "3.5 Demo: 4096x4096 int[][] traversal (16,777,216 ints, ~64 MB)",
+    "N": 4096,
+    "rowMajorMs": 4.8,
+    "colMajorMs": 68.4,
+    "speedup": 14.25
+  },
+  "resizeSpike": {
+    "description": "3.13 Demo: ArrayList 5,000,000 adds (median / p99 / max in ns)",
+    "n": 5000000,
+    "unsized": { "medianNs": 21, "p99Ns": 65, "maxNs": 48920400 },
+    "presized": { "medianNs": 19, "p99Ns": 45, "maxNs": 42100 }
+  },
+  "hibernateSql": {
+    "description": "4.11 Demo: N+1 vs JOIN FETCH (100 posts)",
+    "lazyStatements": 101,
+    "lazyMs": 202,
+    "joinFetchStatements": 1,
+    "joinFetchMs": 3.8
+  },
+  "flameProfileDemo": {
+    "description": "6.14 Demo: profile, fix, re-measure (handleRequest)",
+    "before": { "p50Ms": 412, "p99Ms": 1240, "hotspot": "List.contains()", "hotspotShare": 0.84 },
+    "after": { "p50Ms": 18, "p99Ms": 41, "hotspot": "JSON.serialize()", "hotspotShare": 0.42 }
+  }
+}
