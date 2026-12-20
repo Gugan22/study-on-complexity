@@ -1,6 +1,6 @@
 # Study on Complexity
 
-**Live App:** [https://study-on-complexity.vercel.app](https://study-on-complexity.vercel.app)
+**Live App:** [https://gugan22.github.io/study-on-complexity/](https://gugan22.github.io/study-on-complexity/)
 
 An interactive software performance & algorithmic complexity experience built with **Next.js**, **WebGL2**, **Canvas 2D particle physics**, and **`@chenglou/pretext`** typography.
 

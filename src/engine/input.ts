@@ -43,7 +43,8 @@ export function useDeckKeyboardInput() {
       // Hidden presenter shortcut: Ctrl+Shift+P opens the /prompter window
       if ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === "P" || e.key === "p")) {
         e.preventDefault();
-        window.open("/prompter", "complexities_prompter", "width=1100,height=860");
+        const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+        window.open(`${basePath}/prompter`, "complexities_prompter", "width=1100,height=860");
         return;
       }
 

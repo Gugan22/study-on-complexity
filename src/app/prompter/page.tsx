@@ -334,7 +334,8 @@ export default function HiddenPrompterPage() {
               type="button"
               className="arch-btn"
               onClick={() => {
-                window.open(`/learn#/${currentSlide.id}`, "complexities_stage");
+                const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+                window.open(`${basePath}/learn#/${currentSlide.id}`, "complexities_stage");
               }}
               style={{ padding: "5px 10px", fontSize: 11 }}
             >
