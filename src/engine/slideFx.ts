@@ -195,11 +195,6 @@ const SLIDE_FX_LIST: SlideFx[] = [
   { id: "8.4", visual: "attack-funnel" },
   { id: "8.6", visual: "input-stream" },
 
-  // Module 9
-  { id: "9.1", visual: "challenge-intro", textFx: "scramble" },
-  { id: "9.2", visual: "challenge-intro" },
-  { id: "9.3", visual: "challenge-intro" },
-  { id: "9.4", visual: "challenge-intro" },
 ];
 
 export const SLIDE_FX: Record<string, SlideFx> = Object.fromEntries(
